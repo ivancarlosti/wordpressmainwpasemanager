@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Plugin Name:       MainWP ASE Manager
  * Plugin URI:        https://github.com/ivancarlosti/wordpressmainwpasemanager
  * Description:       Push Admin and Site Enhancements (ASE) settings to your MainWP child sites from a single dashboard.
- * Version:           2.1.1
+ * Version:           2.1.2
  * Requires at least: 5.0
  * Requires PHP:      8.2
  * Author:            ivancarlosti
@@ -133,7 +133,7 @@ class MainWP_ASE_Manager {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.1.1';
+	const VERSION = '2.1.2';
 
 	/**
 	 * Plugin basename of the MainWP Dashboard plugin.
